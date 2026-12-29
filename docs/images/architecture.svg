@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 492" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Pipeline: Musixmatch API to Lambda and S3, a second Lambda to CSV in S3, then Glue and Athena">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17343d"/></marker></defs>
+<rect x="1" y="1" width="1198" height="490" rx="18" fill="#f4f9f7" stroke="#c5ddd7" stroke-width="2"/>
+<rect x="250" y="28" width="290" height="436" rx="14" fill="#e3f1ed"/><text x="270" y="68" font-size="21" font-weight="700" fill="#0b7f73">1. Extract</text>
+<rect x="265" y="96" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="265" y="110" width="5" height="56" rx="2.5" fill="#d6246e"/>
+<text x="285" y="133" font-size="18" font-weight="600" fill="#17343d">CloudWatch schedule</text><text x="285" y="157" font-size="14.5" fill="#48626a">Runs once a day</text>
+<rect x="265" y="226" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="265" y="240" width="5" height="56" rx="2.5" fill="#ed7100"/>
+<text x="285" y="263" font-size="18" font-weight="600" fill="#17343d">Lambda: extractor</text><text x="285" y="287" font-size="14.5" fill="#48626a">Calls the API with requests</text>
+<rect x="265" y="356" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="265" y="370" width="5" height="56" rx="2.5" fill="#5c9414"/>
+<text x="285" y="393" font-size="18" font-weight="600" fill="#17343d">Amazon S3: raw JSON</text><text x="285" y="417" font-size="14.5" fill="#48626a">raw_data/tobe_processed/</text>
+<rect x="565" y="28" width="290" height="436" rx="14" fill="#e3f1ed"/><text x="585" y="68" font-size="21" font-weight="700" fill="#0b7f73">2. Transform</text>
+<rect x="580" y="96" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="580" y="110" width="5" height="56" rx="2.5" fill="#5c9414"/>
+<text x="600" y="133" font-size="18" font-weight="600" fill="#17343d">S3 trigger</text><text x="600" y="157" font-size="14.5" fill="#48626a">New object in tobe_processed/</text>
+<rect x="580" y="226" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="580" y="240" width="5" height="56" rx="2.5" fill="#ed7100"/>
+<text x="600" y="263" font-size="18" font-weight="600" fill="#17343d">Lambda: transformer</text><text x="600" y="287" font-size="14.5" fill="#48626a">Flattens tracks with pandas</text>
+<rect x="580" y="356" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="580" y="370" width="5" height="56" rx="2.5" fill="#5c9414"/>
+<text x="600" y="393" font-size="18" font-weight="600" fill="#17343d">Amazon S3: clean CSV</text><text x="600" y="417" font-size="14.5" fill="#48626a">transformed_data/album_data/</text>
+<rect x="880" y="28" width="290" height="436" rx="14" fill="#e3f1ed"/><text x="900" y="68" font-size="21" font-weight="700" fill="#0b7f73">3. Load and query</text>
+<rect x="895" y="96" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="895" y="110" width="5" height="56" rx="2.5" fill="#8c4fff"/>
+<text x="915" y="133" font-size="18" font-weight="600" fill="#17343d">Glue crawler</text><text x="915" y="157" font-size="14.5" fill="#48626a">Infers the schema</text>
+<rect x="895" y="226" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="895" y="240" width="5" height="56" rx="2.5" fill="#8c4fff"/>
+<text x="915" y="263" font-size="18" font-weight="600" fill="#17343d">Glue Data Catalog</text><text x="915" y="287" font-size="14.5" fill="#48626a">Holds the table definition</text>
+<rect x="895" y="356" width="260" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="895" y="370" width="5" height="56" rx="2.5" fill="#8c4fff"/>
+<text x="915" y="393" font-size="18" font-weight="600" fill="#17343d">Amazon Athena</text><text x="915" y="417" font-size="14.5" fill="#48626a">Standard SQL on the files</text>
+<rect x="24" y="226" width="176" height="84" rx="10" fill="#fff" stroke="#c5ddd7" stroke-width="1.5"/><rect x="24" y="240" width="5" height="56" rx="2.5" fill="#0fa595"/>
+<text x="44" y="263" font-size="18" font-weight="600" fill="#17343d">Musixmatch API</text><text x="44" y="287" font-size="14.5" fill="#48626a">Weekly US chart</text>
+<path d="M395 181V224" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M395 311V354" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M525 398H552.5V138H578" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M710 181V224" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M710 311V354" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M840 398H867.5V138H893" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M1025 181V224" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M1025 311V354" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+<path d="M200 268H263" fill="none" stroke="#17343d" stroke-width="2" marker-end="url(#m)"/>
+</svg>

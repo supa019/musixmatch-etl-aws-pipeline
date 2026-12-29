@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Music notes rising from a database on a teal tile">
+<defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0fa595"/><stop offset="1" stop-color="#4fc4b4"/></linearGradient>
+<pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2.5H5" stroke="#17343d" stroke-width="1.6"/></pattern></defs>
+<rect x="12" y="12" width="232" height="232" rx="50" fill="url(#t)"/>
+<g stroke="#17343d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M62 158v44c0 12 30 20 66 20s66-8 66-20v-44" fill="#e9f3ee"/>
+<path d="M146 175c28-2 48-9 48-17v44c0 10-20 17-48 19z" fill="url(#h)" stroke="none"/>
+<path d="M62 158v44c0 12 30 20 66 20s66-8 66-20v-44M62 180c0 12 30 20 66 20s66-8 66-20" fill="none"/>
+<ellipse cx="128" cy="158" rx="66" ry="19" fill="#e9f3ee"/>
+<path d="M104 134V56l66-16v78" fill="none" stroke-width="9"/>
+<path d="M104 56l66-16v20l-66 16z" fill="#17343d"/>
+<ellipse cx="88" cy="137" rx="20" ry="14" transform="rotate(-20 88 137)" fill="#17343d"/>
+<ellipse cx="154" cy="121" rx="20" ry="14" transform="rotate(-20 154 121)" fill="#17343d"/>
+</g></svg>
